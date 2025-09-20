@@ -1,0 +1,15 @@
+[package]
+name = "file16"
+version = "1.0.0"
+authors = []
+
+[addresses]
+basic_token="0x0908ad5bdee6a93015e6667cb6846cb0572c669a5ff78d5d0421a87affee90bc"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
