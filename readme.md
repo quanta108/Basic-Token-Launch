@@ -54,4 +54,5 @@ By offering a clean, well-documented, and minimalist approach, we envision this 
 ## Contract Details
 
 "Contract Transaction ID":"0xfcf0b986d165e7c4698e650bc05500b7f19d805c997c0b15496dc0282694e571"
-![alt text](<Screenshot 2025-09-20 182638.png>)
+
+<img width="1919" height="959" alt="Screenshot 2025-09-20 182638" src="https://github.com/user-attachments/assets/4df97af1-3933-4992-989a-eb99c9c9803d" />
